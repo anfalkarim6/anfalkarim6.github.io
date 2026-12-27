@@ -6,10 +6,10 @@ export const site = {
   initials: 'AK',
   tagline: 'Essays and drawings on architecture',
   description:
-    'Anfal Karim writes about buildings to understand how they think, from Mughal screens to Brutalist estates, and draws her own to find out if she is right.',
+    'Anfal Karim writes about buildings to understand how they think, from Mughal screens to Brutalist estates, and sketches unbuilt concepts to try the ideas out.',
   city: 'Quetta',
   country: 'Pakistan',
-  statement: 'I write about buildings to understand how they think, and draw my own to find out if I’m right.',
+  statement: 'I write about buildings to understand how they think, and sketch concepts to try the ideas out.',
   status: 'Applying to architecture programmes in the UK and US for 2027 entry',
   email: 'anfal.karim662023@icloud.com',
 } as const;
